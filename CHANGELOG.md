@@ -1,3 +1,10 @@
+## [1.12.0-dev.2](https://github.com/erobertsme/shatteredpixel-morphe-patches/compare/v1.12.0-dev.1...v1.12.0-dev.2) (2026-11-29)
+
+### ✨ New Features
+
+* add an Undo Last Action tag ([c9ac3d0](https://github.com/erobertsme/shatteredpixel-morphe-patches/commit/c9ac3d0b89a8071445785121398733731a26ac17))
+* add Screen blocks to stop taps reaching the dungeon ([d0248a3](https://github.com/erobertsme/shatteredpixel-morphe-patches/commit/d0248a35cd95f32a6943b9decd32af1f805607fd))
+
 ## [1.12.0-dev.1](https://github.com/erobertsme/shatteredpixel-morphe-patches/compare/v1.11.1-dev.1...v1.12.0-dev.1) (2026-11-27)
 
 ### ✨ New Features
